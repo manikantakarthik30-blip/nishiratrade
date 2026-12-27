@@ -1,97 +1,241 @@
-# NISHIRA .TRADE
+# NISHIRA.TRADE
 
-Build a full-stack paper trading web app called "Nishira.Trade" with the following pages and features:
+**Practice the market. Risk nothing. Learn everything.**
 
-🎨 DESIGN THEME:
-- Clean and minimal UI with a deep space theme
-- Dark background (#0a0a1a) with animated floating stars and subtle nebula gradients
-- Accent colors: electric blue (#00d4ff) and soft purple (#7c3aed)
-- Smooth animations on all interactions (hover, click, page transitions)
-- Professional font: Inter or Space Grotesk from Google Fonts
+NISHIRA.TRADE is a web-based paper-trading platform for practising stock-market decisions with virtual funds. It brings Indian and US market watchlists, simulated trading, portfolio tracking, charts, stock analysis, and learning resources into one responsive application.
 
-📄 PAGE 1 — HOMEPAGE (Landing Page) at route "/":
-- Full-screen hero section with animated starfield background (CSS/JS animated stars)
-- App name "CosmicTrade" with a glowing tagline: "Practice the stock market with real data, fake money."
-- Three feature cards: Real-Time Data, Zero Risk, Portfolio Tracker
-- A glowing "Start Trading" CTA button that navigates to /signup
-- Simple navbar with logo, Login, and Sign Up buttons
+<p align="center">
+  <a href="https://nishiratrade.lovable.app">Live Application</a>
+  ·
+  <a href="https://github.com/manikantakarthik30-blip/nishiratrade">Source Code</a>
+</p>
 
-📄 PAGE 2 — DASHBOARD at route "/dashboard" (protected, after login):
-- Welcome message with user's name and virtual balance (starting ₹1,00,000 and $10,000)
-- Portfolio summary card: total value, profit/loss, percentage change
-- Watchlist panel: list of saved stocks with simulated live price updates every 3 seconds
-- Recent trades table: stock name, buy price, current price, P&L
-- Quick Buy/Sell action buttons on each stock row
-- Sidebar navigation with: Dashboard, Markets, Portfolio, Leaderboard icons and labels
+---
 
-📄 PAGE 3 — MARKETS PAGE at route "/markets":
-- Search bar to find any Indian (NSE/BSE) or US (NASDAQ/NYSE) stock
-- Stock cards showing: name, ticker, current price, % change (green/red color coded)
-- Filter tabs: All | Indian Stocks | US Stocks | Top Gainers | Top Losers
-- Use a list of at least 20 popular mock stocks (10 Indian: RELIANCE, TCS, INFY, HDFC, WIPRO, BAJAJ, TITAN, LT, ICICI, SBIN and 10 US: AAPL, GOOGL, MSFT, AMZN, TSLA, META, NVDA, NFLX, AMD, UBER)
-- Clicking a stock opens a detail side panel with a simulated price line chart
+## Demo video
 
-📄 PAGE 4 — TRADE EXECUTION PAGE at route "/trade/:ticker":
-- Stock name and simulated live price at the top
-- Line chart showing simulated last 7 days price history
-- Buy/Sell toggle button
-- Input fields: Quantity, Order Type (Market/Limit)
-- Estimated cost calculator that auto-updates as quantity changes
-- "Place Order" glowing button
-- Available balance shown clearly
-- After placing order: show success toast and update portfolio
+Watch the application walkthrough:
 
-📄 PAGE 5 — PORTFOLIO PAGE at route "/portfolio":
-- All current holdings in a clean table with columns: Stock, Qty, Avg Buy Price, Current Price, P&L, P&L%
-- Pie chart showing portfolio allocation by stock using recharts
-- Total invested vs current value comparison bar
-- Realized and unrealized P&L breakdown section
+**[▶ Watch the NISHIRA.TRADE demo](PASTE_YOUR_VIDEO_URL_HERE)**
 
-📄 PAGE 6 — LEADERBOARD at route "/leaderboard":
-- Table showing mock users ranked by portfolio performance
-- Columns: Rank, Username, Portfolio Value, Return %
-- Current user highlighted in the list
+> Replace `PASTE_YOUR_VIDEO_URL_HERE` with your final video URL. If the video is hosted on YouTube, use its share URL. For a video uploaded to GitHub, use the uploaded asset URL.
 
-🔐 AUTH (Supabase):
-- Sign Up page at /signup with email + password
-- Login page at /login with email + password
-- Space-themed background with animated stars on auth pages
-- After login redirect to /dashboard
-- Protected routes: /dashboard, /markets, /trade, /portfolio, /leaderboard
+---
 
-💡 TECHNICAL REQUIREMENTS:
-- Use Supabase for authentication and database
-- Store trades and portfolio in Supabase database
-- Simulate real-time price updates using setInterval every 3 seconds with small random fluctuations (+/- 0.5% to 2%)
-- Mobile responsive design with hamburger menu on mobile
-- Smooth page transitions using framer-motion or CSS transitions
-- Toast notifications (using shadcn/ui toast) for: order placed successfully, order failed, watchlist updated, insufficient balance
-- Use recharts for all charts (line chart, pie chart)
-- All Indian stock prices in ₹ (INR), US stocks in $ (USD)
-- Store user's virtual balance in Supabase (₹1,00,000 for Indian, $10,000 for US)
-- .env.example file with all required environment variables clearly labeled
+## What the application includes
 
-⚠️ NOTE: Leave all API keys as placeholder values in .env.example. The user will add real keys later. Use Supabase for auth and data persistence.
+### 1. Landing page
+- Product introduction and feature overview.
+- Links to sign in or create an account.
+- Responsive navigation and a space-inspired visual theme.
+- Quick access to the learning section.
 
-This project was built with [Lovable](https://lovable.dev).
+### 2. Authentication and account security
+- Sign up and sign in using Supabase authentication.
+- Password recovery and reset routes.
+- Protected application pages that require an authenticated session.
+- Profile, settings, and security pages.
+- Session inactivity warning.
 
-**Live app**: https://nishiratrade.lovable.app
+### 3. Trading dashboard
+- Separate virtual INR and USD balances.
+- Indian and US portfolio value and profit/loss summaries.
+- Portfolio performance charts.
+- Personal watchlist and recent trade information.
+- Quick-trade access and portfolio export.
 
-## Build with Lovable
+### 4. Markets
+- Search stocks by company name or ticker.
+- Browse Indian and US market instruments.
+- Filter by market, top gainers, and top losers.
+- View price movement and sparklines.
+- Add or remove stocks from a personal watchlist.
+- Open a stock chart or start a trade from a market listing.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/85bd0b89-616e-4192-a545-3074c825e387).
+### 5. Trade execution
+- Buy and sell stocks using virtual funds.
+- Select a stock and enter an order through the trade interface.
+- Quick-trade access from supported screens.
+- Holdings, balances, and trade records are reflected in the account.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+### 6. Portfolio
+- View current holdings and position-level performance.
+- Review portfolio allocation and performance charts.
+- Inspect trade history.
+- Export portfolio and trade data.
 
-## Development
+### 7. Charts and stock analysis
+- Dedicated chart page for supported symbols.
+- Stock analysis workspace for Indian and US instruments.
+- Generate analysis reports and export supported reports to PDF, DOCX, or spreadsheet formats.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### 8. Learning resources
+- Curated stock-market learning videos.
+- Learning content grouped by topic, language, and difficulty.
+- Includes English, Hindi, and Telugu resources.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+### 9. Leaderboard
+- Compare paper-trading performance with other listed participants.
+
+---
+
+## Market data and simulation
+
+NISHIRA.TRADE is a **paper-trading application**, not a brokerage platform. Orders use virtual funds and do not execute on a real exchange.
+
+- The application refreshes displayed market prices periodically.
+- Simulated price values are used as a fallback where a live provider is not configured or available.
+- Optional market-data integrations are supported through Finnhub and Alpha Vantage environment variables.
+- Availability and freshness of live data depend on provider access, API limits, and configuration.
+
+Do not treat simulated prices, generated analysis, or paper-trading results as investment advice or real-time exchange quotes.
+
+---
+
+## Technology stack
+
+| Area | Technologies |
+|---|---|
+| Frontend | React 19, TypeScript, Vite |
+| Routing | TanStack Router and TanStack Start |
+| Styling and UI | Tailwind CSS, shadcn/ui, Radix UI |
+| Charts and visualisation | Lightweight Charts, Recharts |
+| Animation | Framer Motion |
+| Server state | TanStack Query |
+| Authentication and database | Supabase |
+| Market data integrations | Finnhub and Alpha Vantage (optional) |
+| Data export | SheetJS, jsPDF, DOCX |
+
+---
+
+## Run locally
+
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+- A configured Supabase project for authentication and persisted user data
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/manikantakarthik30-blip/nishiratrade.git
+cd nishiratrade
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure environment variables
+
+Create a local `.env` file in the project root using `.env.example` as the reference.
+
+| Variable | Purpose |
+|---|---|
+| `VITE_SUPABASE_URL` | Supabase project URL used by the client |
+| `VITE_SUPABASE_PUBLISHABLE_KEY` | Supabase publishable key used by the client |
+| `VITE_SUPABASE_PROJECT_ID` | Supabase project identifier |
+| `SUPABASE_URL` | Server-side Supabase project URL |
+| `SUPABASE_PUBLISHABLE_KEY` | Server-side Supabase publishable key |
+| `SUPABASE_PROJECT_ID` | Server-side Supabase project identifier |
+| `FINNHUB_API_KEY` | Optional Finnhub market-data integration |
+| `ALPHA_VANTAGE_KEY` | Optional Alpha Vantage historical market-data integration |
+
+Use your own Supabase project values. Keep private credentials out of source control and never commit your local `.env` file. The example file contains placeholders, not working credentials.
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
+
+Open the local URL printed by Vite in your terminal.
+
+### 5. Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+### Useful scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run build:dev` | Create a development-mode build |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+---
+
+## Application routes
+
+| Route | Description | Access |
+|---|---|---|
+| `/` | Landing page | Public |
+| `/auth` | Sign in and sign up | Public |
+| `/forgot-password` | Password recovery | Public |
+| `/reset-password` | Reset password | Public |
+| `/dashboard` | Trading dashboard | Authentication required |
+| `/markets` | Stock market listings | Authentication required |
+| `/trade/:ticker` | Trade a selected ticker | Authentication required |
+| `/portfolio` | Holdings and trade history | Authentication required |
+| `/chart` | Stock charts | Application route |
+| `/analysis` | Stock analysis workspace | Authentication required |
+| `/learn` | Learning resources | Authentication required |
+| `/leaderboard` | Performance leaderboard | Authentication required |
+| `/profile` | User profile | Authentication required |
+| `/settings` | Account settings | Authentication required |
+| `/security` | Account security | Authentication required |
+| `/docs` | Application documentation | Application route |
+
+---
+
+## Project structure
+
+```text
+nishiratrade/
+├── public/                 # Static assets
+├── src/
+│   ├── components/         # Reusable UI and chart components
+│   ├── hooks/              # Shared React hooks
+│   ├── integrations/       # Supabase client and generated types
+│   ├── lib/                # Application logic and stock utilities
+│   ├── routes/             # File-based application routes
+│   └── utils/              # Export and utility functions
+├── supabase/               # Supabase configuration and migrations
+├── .env.example            # Environment variable template
+├── package.json
+└── README.md
+```
+
+---
+
+## Important notes
+
+- This project is intended for education and paper-trading practice.
+- It does not place real buy or sell orders and is not connected to a brokerage account.
+- Market prices may be simulated or delayed depending on configured data providers.
+- Generated stock analysis is informational and should not be used as a substitute for independent research or professional financial advice.
+- Never publish Supabase secrets, service-role keys, or other private credentials.
+
+---
+
+## Links
+
+- **Live application:** https://nishiratrade.lovable.app
+- **GitHub repository:** https://github.com/manikantakarthik30-blip/nishiratrade
+
+---
+
+## Author
+
+**Manikanta Balaga**
+
+Built as a paper-trading and stock-market learning project.
+
