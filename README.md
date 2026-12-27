@@ -14,11 +14,9 @@ NISHIRA.TRADE is a web-based paper-trading platform for practising stock-market 
 
 ## Demo video
 
-Watch the application walkthrough:
+Watch the NISHIRA.TRADE application walkthrough:
 
-**[▶ Watch the NISHIRA.TRADE demo]https://drive.google.com/file/d/1CcbkVPtMUrYavCagdpybM0e7MABV1ide/view?usp=drivesdk)**
-
-> Replace `https://drive.google.com/file/d/1CcbkVPtMUrYavCagdpybM0e7MABV1ide/view?usp=drivesdk` with your final video URL. If the video is hosted on YouTube, use its share URL. For a video uploaded to GitHub, use the uploaded asset URL.
+[▶ Watch the NISHIRA.TRADE demo](https://drive.google.com/file/d/1CcbkVPtMUrYavCagdpybM0e7MABV1ide/view?usp=drivesdk)
 
 ---
 
