@@ -18,6 +18,41 @@ Watch the NISHIRA.TRADE application walkthrough:
 
 [▶ Watch the NISHIRA.TRADE demo](https://drive.google.com/file/d/1CcbkVPtMUrYavCagdpybM0e7MABV1ide/view?usp=drivesdk)
 
+
+---
+
+## Application screenshots
+
+The following visual walkthrough follows the exact screen order in the supplied five-page screenshot reference.
+
+### Page 1 — Landing page, dashboard, and markets
+
+- **Landing page:** “Trade Smart. Start Safe.” hero, product navigation, virtual-trading introduction, and platform highlights.
+- **Dashboard:** Welcome panel, virtual INR and USD balances, portfolio value cards, and INR/USD portfolio performance charts.
+- **Markets:** Indian and US stock listings with prices, movement indicators, watchlist controls, and Trade/Chart actions.
+
+### Page 2 — Chart, stock analysis, and portfolio
+
+- **Trading chart:** Candlestick chart, volume bars, timeframe controls, indicators, watchlist, and market symbols.
+- **Stock Analysis Lab:** AI-assisted stock analysis search, generated report view, and report download action.
+- **Portfolio:** INR and USD allocation summaries, holdings table, P&L information, and Buy More/Sell actions.
+
+### Page 3 — Learning resources and documentation
+
+- **Learn:** Curated trading education videos covering candlestick patterns, options trading, support/resistance, technical analysis, and indicators.
+- **Documentation:** In-app documentation navigation and Getting Started guidance for using the virtual trading platform.
+
+### Page 4 — NISHIRA.AI assistant
+
+- **AI trading education assistant:** Chat interface for learning candlestick patterns, chart reading, RSI, MACD, Bollinger Bands, trading concepts, and portfolio analysis.
+- The assistant screen explicitly states that it provides education and does not tell users to buy or sell specific stocks.
+
+### Page 5 — Leaderboard
+
+- **Leaderboard:** Global, India, and USA views for comparing paper-trading participants by rank, portfolio value, and return.
+
+> Screenshot reference: the supplied NISHIRA.TRADE_SCREENSHOTS.pdf contains these five page compositions. The descriptions above document the visible screens; the PDF itself has not been added as a repository asset, so this section does not display embedded image files yet.
+
 ---
 
 ## What the application includes
